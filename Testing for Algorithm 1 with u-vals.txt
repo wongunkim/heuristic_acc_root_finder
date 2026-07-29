@@ -1,0 +1,80 @@
+Testing for sigma-soft EI test I (7/29/2026)
+				: m>0, m-1 roots are inside the disk : D(c=0.0, r=0.99999)
+				: 1 root is on the boundary of the circle: C(c=0.0, r=0.99999)
+				: d-m>0, d-m-1 roots are outside the disk : A(0.0, r=1.0,R=1.0e+14)
+				: 1 root is on the boundary of the circle: C(c=0.0, r=1.4142)
+
+-----------------------------------------------------------------------------------------------
+d=6400, m_vals=[1, 6399, 6400], the value of u=1
+
+Exclusion counts by m:
+m=1: 20 out of 20
+m=6399: 20 out of 20
+m=6400: 20 out of 20
+
+      d     m  sigma  isolation  incorrect  max_NIR_evals  max_q
+0  6400     1    1.4    1.00001         20              2      2
+1  6400  6399    1.4    1.00001         20              2      2
+2  6400  6400    1.4    1.00001         20              2      2
+
+Process finished with exit code 0
+
+--------------------------------------------------------------
+d=6400, m_vals=[1, 6399, 6400], the value of u=2
+								 
+Exclusion counts by m:
+m=1: 20 out of 20
+m=6399: 0 out of 20
+m=6400: 0 out of 20
+
+      d     m  sigma  isolation  incorrect  max_NIR_evals  max_q
+0  6400     1    1.4    1.00001         20              4      4
+1  6400  6399    1.4    1.00001          0              4      4
+2  6400  6400    1.4    1.00001          0              4      4
+
+Process finished with exit code 0
+----------------------------------------------------------------
+
+d=6400, m_vals=[1, 6399, 6400], the value of u=3
+Exclusion counts by m:
+m=1: 20 out of 20
+m=6399: 0 out of 20
+m=6400: 0 out of 20
+
+      d     m  sigma  isolation  incorrect  max_NIR_evals  max_q
+0  6400     1    1.4    1.00001         20              8      8
+1  6400  6399    1.4    1.00001          0              4      8
+2  6400  6400    1.4    1.00001          0              4      8
+
+Process finished with exit code 0
+--------------------------------------------------------------
+:d=6400, m_vals=[1, 6399, 6400], the value of u=4
+					 
+					
+Exclusion counts by m:
+m=1: 20 out of 20
+m=6399: 0 out of 20
+m=6400: 0 out of 20
+
+      d     m  sigma  isolation  incorrect  max_NIR_evals  max_q
+0  6400     1    1.4    1.00001         20             16     16
+1  6400  6399    1.4    1.00001          0              4     16
+2  6400  6400    1.4    1.00001          0              4     16
+
+Process finished with exit code 0
+
+--------------------------------------------------------------
+d=6400, m_vals=[1, 6399, 6400], the value of u=5
+
+Exclusion counts by m:
+m=1: 0 out of 20
+m=6399: 0 out of 20
+m=6400: 0 out of 20
+
+      d     m  sigma  isolation  incorrect  max_NIR_evals  max_q
+0  6400     1    1.4    1.00001          0             32     32
+1  6400  6399    1.4    1.00001          0              4     32
+2  6400  6400    1.4    1.00001          0              4     32
+
+Process finished with exit code 0
+----------------------------------------------------------------
